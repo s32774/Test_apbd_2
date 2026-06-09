@@ -1,0 +1,70 @@
+[
+  {
+    "screeningId": 1,
+    "movie": {
+      "title": "The Grand Illusion",
+      "director": "Jean Renoir",
+      "durationMinutes": 114,
+      "genre": "Drama"
+    },
+    "hall": {
+      "name": "Hall A",
+      "capacity": 200,
+      "type": "IMAX"
+    },
+    "screeningDate": "2026-06-15T18:00:00",
+    "ticketPrice": 35.0,
+    "availableSeats": 195,
+    "tickets": [
+      {
+        "seatNumber": "A12",
+        "purchasedAt": "2026-06-10T14:30:00",
+        "customer": {
+          "firstName": "Anna",
+          "lastName": "Kowalska",
+          "email": "anna@email.com",
+          "phone": "123456789"
+        }
+      },
+      {
+        "seatNumber": "A13",
+        "purchasedAt": "2026-06-11T09:00:00",
+        "customer": {
+          "firstName": "Jan",
+          "lastName": "Nowak",
+          "email": "jan@email.com",
+          "phone": "234567891"
+        }
+      }
+    ]
+  },
+  {
+    "screeningId": 3,
+    "movie": {
+      "title": "Solaris",
+      "director": "Andrei Tarkovsky",
+      "durationMinutes": 167,
+      "genre": "Sci-Fi"
+    },
+    "hall": {
+      "name": "Hall C",
+      "capacity": 80,
+      "type": "VIP"
+    },
+    "screeningDate": "2026-06-15T20:30:00",
+    "ticketPrice": 55.0,
+    "availableSeats": null,
+    "tickets": [
+      {
+        "seatNumber": "V3",
+        "purchasedAt": "2026-06-12T16:45:00",
+        "customer": {
+          "firstName": "Maria",
+          "lastName": "Wisniewska",
+          "email": "maria@email.com",
+          "phone": "345678912"
+        }
+      }
+    ]
+  }
+]
