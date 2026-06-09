@@ -13,8 +13,11 @@ public class Screening
     public int MovieId { get; set; }
     public Movie Movie { get; set; } = null!;
     
-    public DateTime? AvailableSeats { get; set; } = null!;
+    public DateTime? ScreeningDate { get; set; } = null!;
+    public int AvailableSeats { get; set; }
+    
     public decimal TicketPrice { get; set; }
+    
     public ICollection<Ticket> Tickets { get; set; } = new List<Ticket>();
         
 }

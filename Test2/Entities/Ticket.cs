@@ -4,9 +4,7 @@ public class Ticket
 {
     
         [MaxLength(10)]
-        public string FirstName { get; set; } = null!;
-        public DateTime CreatedAt { get; set; }
-
+        public string SeatNumber { get; set; } = null!;
         public DateTime? PurchasedAt { get; set; }
 
         //FK
